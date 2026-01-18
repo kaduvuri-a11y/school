@@ -1,0 +1,109 @@
+/* Page background */
+:host {
+  display: block;
+  padding: 15px;
+  background-color: #f4f6f9;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e3c72;
+  font-weight: bold;
+}
+
+/* Table main */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Table header */
+th {
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Table body cells */
+td {
+  padding: 8px;
+  font-size: 13px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Remove default border attribute effect */
+table[border] {
+  border: none;
+}
+
+/* Inputs & select */
+input,
+select {
+  width: 100%;
+  padding: 6px;
+  font-size: 12px;
+  border: 1px solid #b0bec5;
+  border-radius: 4px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #1976d2;
+}
+
+/* Buttons common */
+button {
+  padding: 6px 10px;
+  margin: 2px;
+  font-size: 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Save button */
+button:first-child {
+  background-color: #2e7d32;
+  color: #fff;
+}
+
+/* PDF button */
+button:last-child {
+  background-color: #f57c00;
+  color: #fff;
+}
+
+/* Hover effect */
+button:hover {
+  opacity: 0.85;
+}
+
+/* Zebra rows */
+tr:nth-child(even) td {
+  background-color: #f9f9f9;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 16px;
+  }
+
+  th, td {
+    font-size: 11px;
+    padding: 6px;
+  }
+
+  button {
+    font-size: 10px;
+    padding: 5px;
+  }
+}

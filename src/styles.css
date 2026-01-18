@@ -1,1 +1,37 @@
 /* You can add global styles to this file, and also import other style files */
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1E90FF; /* school theme color */
+  color: white;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 40px; /* small image */
+  width: 40px;
+  object-fit: cover;
+  border-radius: 50%; /* optional round logo */
+}
+
+.school-name {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.marquee {
+  margin-top: 5px;
+  width: 100%;
+  font-size: 14px;
+  color: #991f1f;
+}

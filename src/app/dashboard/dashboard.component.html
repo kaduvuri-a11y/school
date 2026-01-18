@@ -1,0 +1,25 @@
+<div class="dashboard">
+
+  <!-- LEFT MENU -->
+  <div class="sidebar">
+    <h3>Dashboard</h3>
+
+    <a routerLink="student-register">1. Student Registration</a>
+    <a routerLink="student-details">2. Student Details</a>
+    <a routerLink="student-fees">3. Student Fees</a>
+    <a routerLink="staff-register">4.Staff Registration</a>
+
+   <a routerLink="staff-salaries">5.Staff Salaries</a>
+
+
+    <!-- <button class="logout" (click)="logout()">Logout</button> -->
+     <button class="logout" (click)="logout()">Logout</button>
+
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div class="content">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>

@@ -1,0 +1,60 @@
+<!-- <h2>Student Details</h2>
+
+<table border="1" width="100%">
+  <tr>
+    <th>Name</th>
+    <th>Class</th>
+    <th>Mobile</th>
+    <th>Fees</th>
+    <th>Actions</th>
+  </tr>
+
+  <tr *ngFor="let s of students; let i = index">
+    <td>{{ s.name }}</td>
+    <td>{{ s.class }}</td>
+    <td>{{ s.mobile }}</td>
+    <td>{{ s.fees }}</td>
+    <td>
+      <button (click)="viewStudent(s)">View</button>
+      <button (click)="editStudent(s, i)">Edit</button>
+      <button (click)="deleteStudent(i)">Delete</button>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+<h3 *ngIf="editIndex !== null">Edit Student</h3>
+
+<input placeholder="Name" [(ngModel)]="name"><br>
+<input placeholder="Class" [(ngModel)]="studentClass"><br>
+<input placeholder="Mobile" [(ngModel)]="mobile"><br>
+<input placeholder="Fees" [(ngModel)]="fees"><br><br>
+
+<button *ngIf="editIndex !== null" (click)="updateStudent()">Update</button> -->
+<h2>Student Details</h2>
+
+<table border="1" width="100%">
+  <button (click)="downloadExcel()">Excel Download</button>
+<button (click)="downloadPDF()">PDF Download</button>
+
+  <tr>
+    <th>Name</th>
+    <th>Class</th>
+    <th>Mobile</th>
+    <th>Fees</th>
+    <th>Action</th>
+  </tr>
+
+  <tr *ngFor="let s of students; let i = index">
+    <td>{{ s.name }}</td>
+    <td>{{ s.class }}</td>
+    <td>{{ s.mobile }}</td>
+    <td>{{ s.fees }}</td>
+    <td>
+      <button (click)="deleteStudent(i)">Delete</button>
+
+    </td>
+  </tr>
+  
+</table>

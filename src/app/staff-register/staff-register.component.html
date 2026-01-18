@@ -1,0 +1,22 @@
+<h2>Staff Registration</h2>
+
+<input placeholder="Staff Name" [(ngModel)]="name">
+<input placeholder="Phone Number" [(ngModel)]="phone">
+<input placeholder="Subject" [(ngModel)]="subject">
+<input placeholder="Qualification" [(ngModel)]="qualification">
+<input placeholder="Salary" type="number" [(ngModel)]="salary">
+<input placeholder="Account Number" [(ngModel)]="account">
+<input placeholder="IFSC Code" [(ngModel)]="ifsc">
+<input placeholder="Branch Name" [(ngModel)]="branch">
+
+<button (click)="registerStaff()">Register</button>
+
+<hr>
+
+<h3>Registered Staff</h3>
+<ul>
+  <li *ngFor="let s of staffList; let i = index">
+    {{s.name}} - {{s.subject}} - {{s.phone}} - ₹{{s.salary}}
+    <button (click)="deleteStaff(i)">Delete</button>
+  </li>
+</ul>

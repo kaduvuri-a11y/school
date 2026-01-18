@@ -1,0 +1,26 @@
+<h2>Student Registration</h2>
+
+<input placeholder="Student Name" [(ngModel)]="studentName">
+<br>
+
+<input placeholder="Class" [(ngModel)]="studentClass">
+<br>
+
+<input placeholder="Mobile Number" [(ngModel)]="mobile">
+<br>
+
+<input placeholder="Fees" [(ngModel)]="fees">
+<br><br>
+
+<!-- <button (click)="saveStudent()">Save</button> -->
+<button (click)="saveStudent()">Register</button>
+
+<hr>
+
+<h3>Registered Students</h3>
+
+<ul>
+  <li *ngFor="let s of students">
+    {{ s.name }} - {{ s.class }} - {{ s.mobile }} - {{ s.fees }}
+  </li>
+</ul>
