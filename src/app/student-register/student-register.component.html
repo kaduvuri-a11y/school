@@ -1,4 +1,4 @@
-<h2>Student Registration</h2>
+<!-- <h2>Student Registration</h2>
 
 <input placeholder="Student Name" [(ngModel)]="studentName">
 <br>
@@ -13,7 +13,7 @@
 <br><br>
 
 <!-- <button (click)="saveStudent()">Save</button> -->
-<button (click)="saveStudent()">Register</button>
+<!-- <button (click)="saveStudent()">Register</button>
 
 <hr>
 
@@ -22,5 +22,41 @@
 <ul>
   <li *ngFor="let s of students">
     {{ s.name }} - {{ s.class }} - {{ s.mobile }} - {{ s.fees }}
+  </li>
+</ul> --> -->
+<h2>Student Registration</h2>
+
+<input placeholder="Student Name" [(ngModel)]="studentName">
+<br>
+
+<input placeholder="Class" [(ngModel)]="studentClass">
+<br>
+
+<input placeholder="Mobile Number" [(ngModel)]="mobile">
+<br>
+
+<input placeholder="Fees" [(ngModel)]="fees">
+<br>
+
+<!-- ✅ Joining Date -->
+<input type="date" [(ngModel)]="joiningDate">
+<br>
+
+<!-- ✅ Photo Upload -->
+<!-- <input type="file" (change)="onFileSelected($event)">
+<br><br> -->
+
+<button (click)="saveStudent()">Register</button>
+
+<hr>
+
+<h3>Registered Students</h3>
+
+<ul>
+  <li *ngFor="let s of students">
+    <img [src]="s.photo" width="60" height="60">
+    {{ s.name }} - {{ s.class }} - {{ s.mobile }} -
+    ₹{{ s.totalFees }} -
+    {{ s.joiningDate }}
   </li>
 </ul>

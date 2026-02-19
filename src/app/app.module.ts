@@ -11,6 +11,7 @@ import { StudentDetailsComponent } from './student-details/student-details.compo
 import { StudentFeesComponent } from './student-fees/student-fees.component';
 import { StaffRegisterComponent } from './staff-register/staff-register.component';
 import { StaffSalariesComponent } from './staff-salaries/staff-salaries.component';
+import { FooterComponent } from './footer/footer.component';
 
 
 
@@ -23,7 +24,8 @@ import { StaffSalariesComponent } from './staff-salaries/staff-salaries.componen
     StudentDetailsComponent,
     StudentFeesComponent,
     StaffRegisterComponent,
-    StaffSalariesComponent
+    StaffSalariesComponent,
+    FooterComponent
   ],
   imports: [
     BrowserModule,

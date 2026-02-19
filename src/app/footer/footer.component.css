@@ -1,0 +1,33 @@
+.footer-box {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #0d6efd, #198754);
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 13px;
+  box-shadow: 0 -3px 8px rgba(0,0,0,0.4);
+}
+
+.footer-box marquee {
+  font-weight: bold;
+  color: #ffeb3b;
+  margin-bottom: 5px;
+}
+
+.footer-content p {
+  margin: 3px 0;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 5px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: #ffeb3b;
+}

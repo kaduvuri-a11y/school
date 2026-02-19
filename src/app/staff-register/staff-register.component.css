@@ -1,109 +1,93 @@
 /* Page background */
 :host {
   display: block;
-  padding: 15px;
-  background-color: #f4f6f9;
+  background: #f4f6f8;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: Arial, sans-serif;
 }
 
-/* Heading */
-h2 {
+/* Headings */
+h2, h3 {
   text-align: center;
-  margin-bottom: 20px;
-  color: #1e3c72;
-  font-weight: bold;
+  color: #2c3e50;
 }
 
-/* Table main */
-table {
+/* Form container */
+input {
   width: 100%;
-  border-collapse: collapse;
-  background-color: #ffffff;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
-
-/* Table header */
-th {
-  background: linear-gradient(90deg, #1976d2, #42a5f5);
-  color: white;
-  padding: 10px;
+  max-width: 400px;
+  display: block;
+  margin: 10px auto;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
   font-size: 14px;
-  text-align: center;
 }
 
-/* Table body cells */
-td {
-  padding: 8px;
-  font-size: 13px;
-  text-align: center;
-  border-bottom: 1px solid #e0e0e0;
-}
-
-/* Remove default border attribute effect */
-table[border] {
-  border: none;
-}
-
-/* Inputs & select */
-input,
-select {
-  width: 100%;
-  padding: 6px;
-  font-size: 12px;
-  border: 1px solid #b0bec5;
-  border-radius: 4px;
+/* Input focus */
+input:focus {
   outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
 }
 
-input:focus,
-select:focus {
-  border-color: #1976d2;
-}
-
-/* Buttons common */
+/* Register button */
 button {
-  padding: 6px 10px;
-  margin: 2px;
-  font-size: 12px;
+  display: block;
+  margin: 15px auto;
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
   border: none;
-  border-radius: 4px;
+  border-radius: 6px;
+  font-size: 15px;
   cursor: pointer;
 }
 
-/* Save button */
-button:first-child {
-  background-color: #2e7d32;
-  color: #fff;
-}
-
-/* PDF button */
-button:last-child {
-  background-color: #f57c00;
-  color: #fff;
-}
-
-/* Hover effect */
 button:hover {
-  opacity: 0.85;
+  background: #2980b9;
 }
 
-/* Zebra rows */
-tr:nth-child(even) td {
-  background-color: #f9f9f9;
+/* Staff list */
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 20px auto;
 }
 
-/* Mobile responsive */
-@media (max-width: 768px) {
-  h2 {
-    font-size: 16px;
+li {
+  background: white;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  font-size: 14px;
+}
+
+/* Delete button */
+li button {
+  background: #e74c3c;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+li button:hover {
+  background: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  li {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
-  th, td {
-    font-size: 11px;
-    padding: 6px;
-  }
-
-  button {
-    font-size: 10px;
-    padding: 5px;
+  li button {
+    margin-top: 8px;
   }
 }
